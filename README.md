@@ -1,4 +1,4 @@
-# registry
+# finora
 
 A new Flutter project.
 
